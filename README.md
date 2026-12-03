@@ -36,7 +36,7 @@ A Python-based Personal Expense Tracker that helps users record, manage, analyse
 
 Here is a preview of the Streamlit dashboard:
 
-![Expense Tracker Dashboard](dashboard.png)
+![Expense Tracker Dashboard](./dashboard.png.png)
 
 ## 🛠️ Technologies Used
 
